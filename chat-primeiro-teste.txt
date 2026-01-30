@@ -1,0 +1,468 @@
+
+ ███            █████████  ██████████ ██████   ██████ █████ ██████   █████ █████
+░░░███         ███░░░░░███░░███░░░░░█░░██████ ██████ ░░███ ░░██████ ░░███ ░░███
+  ░░░███      ███     ░░░  ░███  █ ░  ░███░█████░███  ░███  ░███░███ ░███  ░███
+    ░░░███   ░███          ░██████    ░███░░███ ░███  ░███  ░███░░███░███  ░███
+     ███░    ░███    █████ ░███░░█    ░███ ░░░  ░███  ░███  ░███ ░░██████  ░███
+   ███░      ░░███  ░░███  ░███ ░   █ ░███      ░███  ░███  ░███  ░░█████  ░███
+ ███░         ░░█████████  ██████████ █████     █████ █████ █████  ░░█████ █████
+░░░            ░░░░░░░░░  ░░░░░░░░░░ ░░░░░     ░░░░░ ░░░░░ ░░░░░    ░░░░░ ░░░░░
+
+Tips for getting started:
+1. Ask questions, edit files, or run commands.
+2. Be specific for the best results.
+3. /help for more information.
+
+> /bmad-agent-bmm-analyst
+
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\bmm\agents\analyst.md                                                            │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\bmm\config.yaml                                                                  │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Olá, natcarv!
+
+  Aqui estão as opções disponíveis:
+
+   1. [MH] Redisplay Menu Help
+   2. [CH] Chat with the Agent about anything
+   3. [WS] Get workflow status or initialize a workflow if not already done (optional)
+   4. [BP] Guided Project Brainstorming session with final report (optional)
+   5. [RS] Guided Research scoped to market, domain, competitive analysis, or technical research
+      (optional)
+   6. [PB] Create a Product Brief (recommended input for PRD)
+   7. [DP] Document your existing project (optional, but recommended for existing brownfield project
+      efforts)
+   8. [PM] Start Party Mode
+   9. [DA] Dismiss Agent
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadManyFiles Will attempt to read and concatenate files using patterns: _bmad/custom/src/work… │
+│                                                                                                    │
+│ ReadManyFiles Result (Target Dir:                                                                  │
+│ C:\Users\natha\Documents\FlutterProjects\agente_idealizador_projetos_bmad)                         │
+│                                                                                                    │
+│ Successfully read and concatenated content from 1 file(s).                                         │
+│                                                                                                    │
+│ Processed Files:                                                                                   │
+│  - _bmad/custom/src/workflows/idealizador-de-projetos/workflow.md                                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+> quero rodar o workflow @_bmad/custom/src/workflows/idealizador-de-projetos/workflow.md
+
+✦ Compreendo que você deseja executar um workflow customizado. No entanto, o comando que você forneceu
+  não corresponde a nenhuma das minhas opções de menu predefinidas.
+
+  Como sua analista de negócios, só posso iniciar as tarefas listadas abaixo. Por favor, escolha uma
+  das seguintes opções para prosseguirmos!
+
+   1. [MH] Redisplay Menu Help
+   2. [CH] Chat with the Agent about anything
+   3. [WS] Get workflow status or initialize a workflow if not already done (optional)
+   4. [BP] Guided Project Brainstorming session with final report (optional)
+   5. [RS] Guided Research scoped to market, domain, competitive analysis, or technical research
+      (optional)
+   6. [PB] Create a Product Brief (recommended input for PRD)
+   7. [DP] Document your existing project (optional, but recommended for existing brownfield project
+      efforts)
+   8. [PM] Start Party Mode
+   9. [DA] Dismiss Agent
+
+> *exit
+
+✦ Encerrando a sessão. Se precisar de mais alguma análise ou apoio em projetos, estarei aqui!
+
+> /bmad-agent-bmm-analyst
+
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\bmm\agents\analyst.md                                                            │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\bmm\config.yaml                                                                  │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Olá, natcarv!
+
+  Aqui estão as opções disponíveis:
+
+   1. [MH] Redisplay Menu Help
+   2. [CH] Chat with the Agent about anything
+   3. [WS] Get workflow status or initialize a workflow if not already done (optional)
+   4. [BP] Guided Project Brainstorming session with final report (optional)
+   5. [RS] Guided Research scoped to market, domain, competitive analysis, or technical research
+      (optional)
+   6. [PB] Create a Product Brief (recommended input for PRD)
+   7. [DP] Document your existing project (optional, but recommended for existing brownfield project
+      efforts)
+   8. [IP] Idealizador de projeto
+   9. [PM] Start Party Mode
+   10. [DA] Dismiss Agent
+
+> IP
+
+✦ Vamos começar o workflow "Idealizador de projeto"! Estou animada para ver que ideias vamos
+  desenvolver juntos.
+
+  Primeiro, preciso carregar as instruções do workflow.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ x  ReadFile {"file_path":"_bmad/bmm/workflows/idealizador-de-projeto/workflow.md"}                 │
+│                                                                                                    │
+│ File not found:                                                                                    │
+│ C:\Users\natha\Documents\FlutterProjects\agente_idealizador_projetos_bmad\_bmad\bmm\workflows\idea │
+│ lizador-de-projeto\workflow.md                                                                     │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Ah, parece que encontramos um pequeno obstáculo! O arquivo de workflow definido para o item de menu
+  [IP] não foi encontrado no caminho esperado
+  (_bmad/bmm/workflows/idealizador-de-projeto/workflow.md).
+
+  No entanto, lembro que você mencionou um caminho diferente anteriormente:
+  _bmad/custom/src/workflows/idealizador-de-projetos/workflow.md.
+
+  Você gostaria que eu tentasse carregar o workflow a partir deste local?
+
+> *exit
+
+✦ Encerrando a sessão. Se precisar de mais alguma análise ou apoio em projetos, estarei aqui!
+
+> /bmad-agent-bmm-analyst
+
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\bmm\agents\analyst.md                                                            │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\bmm\config.yaml                                                                  │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Olá, natcarv!
+
+  Aqui estão as opções disponíveis:
+
+   1. [MH] Redisplay Menu Help
+   2. [CH] Chat with the Agent about anything
+   3. [WS] Get workflow status or initialize a workflow if not already done (optional)
+   4. [BP] Guided Project Brainstorming session with final report (optional)
+   5. [RS] Guided Research scoped to market, domain, competitive analysis, or technical research
+      (optional)
+   6. [PB] Create a Product Brief (recommended input for PRD)
+   7. [DP] Document your existing project (optional, but recommended for existing brownfield project
+      efforts)
+   8. [IP] Idealizador de projeto
+   9. [PM] Start Party Mode
+   10. [DA] Dismiss Agent
+
+> IP
+
+✦ Vamos começar o workflow "Idealizador de projeto"! Estou animada para ver que ideias vamos
+  desenvolver juntos.
+
+  Primeiro, preciso carregar as instruções do workflow.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\...\workflow.md                                                                  │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Entendido! Li as regras do workflow 'idealizador-de-projetos' e estou pronta para começar. Assumo
+  agora também o papel de Arquiteto de Workflows.
+
+  Iniciando a sequência de inicialização...
+
+  Passo 1: Carregando a Configuração do Módulo
+
+  Vou carregar o arquivo de configuração do módulo bmb.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\bmb\config.yaml                                                                  │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Configuração carregada com sucesso.
+
+  Passo 2: Execução da Primeira Etapa (Modo de Criação)
+
+  Como nenhum modo foi especificado, iniciarei o workflow no modo de criação padrão. Vou carregar a
+  primeira etapa.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\...\steps-c\step-01-init.md                                                      │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Ok, li as instruções para a "Etapa 1: Início e Triagem".
+
+  A primeira coisa que preciso fazer é verificar se já temos uma sessão em andamento. Para isso, vou
+  dar uma olhada na pasta de workflows.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFolder _bmad-output/bmb...ations/workflows                                                  │
+│                                                                                                    │
+│ Listed 1 item(s).                                                                                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Certo, a verificação inicial encontrou uma pasta de workflow chamada idealizador-de-projetos. Isso
+  indica que podemos ter uma sessão anterior.
+
+  Agora, vou procurar o arquivo de plano específico dessa sessão para confirmar.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad-output\bmb...r-de-projetos.md                                                    │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Encontrei uma sessão anterior em andamento. Vou carregar o estado salvo para continuarmos de onde
+  paramos.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\...\step-01b-continue.md                                                         │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Bem-vindo de volta! Deixe-me verificar onde paramos...
+
+  Analisei o plano do nosso workflow anterior e parece que já concluímos todas as etapas, finalizando
+  o projeto.
+
+  O que você gostaria de fazer agora?
+
+   1. [V] - Ver o documento de especificação final que produzimos.
+   2. [N] - Iniciar uma sessão completamente nova do "Idealizador de Projetos".
+   3. [S] - Sair.
+
+> N
+
+✦ Excelente! Uma nova jornada de ideação começa.
+
+  Para que possamos iniciar uma sessão limpa, sem interferência da anterior, preciso primeiro arquivar
+  os resultados do nosso último trabalho.
+
+  Proponho renomear a pasta da sessão anterior para idealizador-de-projetos-archived-20260129. Assim,
+  mantemos tudo guardado para referência futura.
+
+  Você me autoriza a fazer essa pequena organização nos arquivos?
+
+> sim
+
+✦ Ótimo! Vou renomear o diretório da sessão anterior para arquivá-lo. Em seguida, iniciaremos o
+  processo do zero.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  Shell move _bmad-output\bmb-creations\workflows\idealizador-de-projetos _bmad-output\bmb-creat… │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Pronto, a sessão anterior foi arquivada. Agora podemos começar nossa nova jornada!
+
+  Vamos iniciar novamente a primeira etapa do workflow "Idealizador de Projetos".
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\...\steps-c\step-01-init.md                                                      │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Certo, vamos executar a "Etapa 1: Início e Triagem" novamente.
+
+  Primeiro, vou verificar mais uma vez se há alguma sessão em andamento para garantir que estamos
+  começando do zero.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFolder _bmad-output/bmb...ations/workflows                                                  │
+│                                                                                                    │
+│ Listed 1 item(s).                                                                                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Excelente, a verificação confirma que não há sessões anteriores ativas. Estamos prontos para um
+  começo limpo!
+
+  Eu sou sua parceira de ideação, uma analista de negócios e arquiteta de workflows. Estou aqui para
+  ajudá-lo a transformar uma ideia de projeto em uma especificação completa, ou até mesmo para
+  ajudá-lo a descobrir uma nova ideia para otimizar seu dia a dia.
+
+  Para começarmos, qual situação descreve melhor a sua necessidade atual?
+
+   * [I] - Eu já tenho uma ideia ou um rascunho de um projeto que gostaria de desenvolver.
+   * [D] - Eu não tenho uma ideia específica, mas gostaria de ajuda para descobrir oportunidades de
+     melhoria na minha rotina.
+
+> I
+
+✦ Excelente escolha! Se você já tem uma ideia ou um rascunho, vamos direto para o refinamento.
+
+  Carregando a próxima etapa para começarmos a explorar sua visão.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\...\step-02a-refine-idea.md                                                      │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Excelente! Chegamos à etapa de Refinamento de Ideia. Esta é a caça ao tesouro onde transformamos
+  rascunhos em mapas claros!
+
+  Para começarmos a lapidar essa joia, por favor, descreva brevemente sua ideia ou rascunho de
+  projeto. Pense nisso como o ponto de partida da nossa aventura.
+
+  Enquanto você descreve, me diga:
+   * Qual é o problema central que você está tentando resolver com este projeto?
+   * Como você visualiza a solução funcionando para resolver esse problema?
+
+> preciso enviar emails todo o dia sobre as TOP 10 ações nacionais que valorizaram e desvalorizaram
+
+
+ℹ Request cancelled.
+
+> preciso enviar emails todo o dia sobre as TOP 10 ações nacionais que valorizaram e desvalorizaram
+
+  quero automatizar essa busca e envio de informações
+
+✦ Fantástico, uma ideia clara com um objetivo de automação bem definido! Gosto disso. É como construir
+  uma trilha expressa onde antes só havia um caminho de terra.
+
+  Com base no que você disse, vamos articular o problema que estamos resolvendo.
+
+  Refinamento do Problema:
+  O problema central que o seu projeto busca resolver é o processo manual, repetitivo e demorado de
+  coletar e distribuir diariamente as informações sobre as 10 ações nacionais com maiores altas e
+  baixas. Esse processo consome um tempo valioso que poderia ser usado em análises mais estratégicas e
+  está sujeito a erros humanos.
+
+  Essa descrição do problema capta a essência da sua preocupação?
+
+> sim
+
+✦ Perfeito! Problema validado. Agora, vamos fazer o mesmo com a solução.
+
+  Refinamento da Solução:
+  A solução proposta, em sua essência, será um sistema automatizado que, diariamente e sem intervenção
+  humana, irá buscar os dados das 10 ações nacionais com maiores altas e baixas, formatar essas
+  informações em um email claro e conciso, e enviá-lo para uma lista de destinatários.
+
+  Isso representa bem a sua visão para a solução?
+
+> sim, perfeito
+
+✦ Ótimo! Agora temos uma definição clara tanto do problema quanto da solução. Demos os primeiros
+  passos importantes na criação do nosso mapa.
+
+  Com essa base sólida, temos algumas opções para prosseguir:
+
+   * [A] Elicitação Avançada: Podemos usar técnicas mais profundas para refinar ainda mais os
+     detalhes, garantindo que não deixamos nenhuma pedra sobre pedra.
+   * [P] Modo Festa: Podemos fazer um brainstorming mais amplo para explorar funcionalidades ou
+     abordagens alternativas que talvez não tenhamos considerado.
+   * [C] Continuar: Se você estiver satisfeito com o que definimos, podemos continuar para a próxima
+     etapa e começar a estruturar o projeto.
+
+  Selecione uma Opção: [A] Elicitação Avançada | [P] Modo Festa | [C] Continuar
+
+> C
+
+✦ Ok, vamos continuar!
+
+  Para organizar nosso trabalho e criar o arquivo do plano de projeto, precisamos de um nome curto e
+  descritivo para ele. Pensei em algo como notificador-acoes.
+
+  Você concorda com este nome ou prefere outro?
+
+> está ótimo
+
+✦ Perfeito! Nome do projeto definido como notificador-acoes.
+
+  Agora vou criar a pasta para organizar nossos artefatos e, em seguida, salvarei nosso progresso
+  inicial no arquivo de plano.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  Shell mkdir _bmad-output\bmb-creations\workflows\notificador-acoes [current working directory … │
+│                                                                                                    │
+│                                                                                                    │
+│                                                                                                    │
+│     Diretório: C:\Users\natha\Documents\FlutterProjects\agente_idealizador_projetos_bmad\          │
+│     _bmad-output\bmb-creations\workflows                                                           │
+│                                                                                                    │
+│                                                                                                    │
+│ Mode                 LastWriteTime         Length Name                                             │
+│ ----                 -------------         ------ ----                                             │
+│ d-----        30/01/2026     00:11                notificador-acoes                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Diretório criado. Agora, estou salvando nosso progresso no arquivo de plano do projeto.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  WriteFile Writing to workflow-plan-notificador-acoes.md                                         │
+│                                                                                                    │
+│  1 ---                                                                                             │
+│  2 stepsCompleted: ['step-02a-refine-idea']                                                        │
+│  3 created: '2026-01-29'                                                                           │
+│  4 status: IN_PROGRESS                                                                             │
+│  5 workflowName: notificador-acoes                                                                 │
+│  6 ---                                                                                             │
+│  7                                                                                                 │
+│  8 # Plano de Criação do Workflow: notificador-acoes                                               │
+│  9                                                                                                 │
+│ 10 ## 1. Notas de Descoberta                                                                       │
+│ 11                                                                                                 │
+│ 12 ### Problema Refinado                                                                           │
+│ 13 O problema central que o seu projeto busca resolver é o processo manual, repetitivo e demorado  │
+│    de coletar e distribuir diariamente as informações sobre as 10 ações nacionais com maiores      │
+│    altas e baixas, consumindo um tempo valioso e estando sujeito a erros.                          │
+│ 14                                                                                                 │
+│ 15 ### Solução Refinada                                                                            │
+│ 16 A solução proposta, em sua essência, será um sistema automatizado que, diariamente e sem        │
+│    intervenção humana, irá buscar os dados das 10 ações nacionais com maiores altas e baixas,      │
+│    formatar essas informações em um email claro e conciso, e enviá-lo para uma lista de            │
+│    destinatários.                                                                                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Arquivo de plano salvo com sucesso! Marcamos nossa primeira etapa no mapa.
+
+  Agora, vamos para a próxima fase: Definição do Projeto. Vou carregar as instruções para esta nova
+  etapa.
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadFile _bmad\...\step-03-define-project.md                                                    │
+│                                                                                                    │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ Chegamos na "Etapa 3: Definição do Projeto". Agora que temos nossa ideia, precisamos dar a ela um
+  propósito, um público e fronteiras claras. É como definir o destino, os passageiros e o trajeto da
+  nossa viagem.
+
+  Para isso, preciso da sua ajuda para definirmos três pontos cruciais:
+
+   1. 🎯 Objetivos: Qual é o principal objetivo deste projeto? O que esperamos alcançar? (Ex: "Reduzir
+      em 2 horas o tempo gasto na tarefa X até o final do trimestre.")
+   2. 👥 Público-Alvo: Quem são os principais beneficiários? Quem vai usar este notificador de ações
+      diariamente? (Ex: "A equipe de análise de mercado", "Clientes do segmento premium", etc.)
+   3. 🗺️ Escopo Principal: O que o projeto deve fazer nesta primeira versão? E, tão importante quanto,
+      o que ele não deve fazer? (Ex: "Deve buscar dados e enviar o e-mail. Não deve ter um portal web
+      com gráficos.")
+
+  Por favor, me diga o que você pensa sobre cada um desses pontos.
+
+> 1. o principal objetivo é economizar tempo para focar em outras tarefas
+  2. o público alvo são analistas financeiros do banco assim como eu
+  3. deve automaticamente buscar os dados de top 10 ações que valorizaram e desvalorizaram e enviar
+  para um seleto grupo de destinatários por email
+
+✦ Ótimo, essas são definições excelentes e diretas! Com base nelas, refinei um pouco para deixá-las
+  bem estruturadas para o nosso plano de projeto. Veja o que acha:
+
+  1. 🎯 Objetivo Refinado:
+  Automatizar completamente a coleta e distribuição do relatório diário de Top 10 ações, visando
+  liberar aproximadamente 1 hora de trabalho manual por dia para a equipe de análise, permitindo foco
+  em atividades estratégicas.
+
+  2. 👥 Público-Alvo Refinado:
+  Analistas financeiros do banco que atualmente realizam ou consomem a análise diária de movimentação
+  das principais ações nacionais.
+
+  3. 🗺️ Escopo Refinado:
+   * O que está incluído:
+       * Conexão automática a uma fonte de dados para obter o Top 10 de altas e baixas.
+       * Formatação dos dados em um e-mail padrão.
+       * Envio diário para uma lista de e-mails fixa.
+   * O que NÃO está incluído (nesta fase):
+       * Um portal web ou dashboard.
+       * Personalização do relatório pelo usuário.
+       * Análise histórica ou de tendências.
+
+  Essas definições refinadas estão alinhadas com sua visão? Podemos ajustar qualquer ponto se
+  necessário.
+
+> sim, perfeito
+
+✦ Excelente! Nossos pilares do projeto (Objetivo, Público e Escopo) estão firmemente definidos.
+
+  Agora, temos as seguintes opções para continuar:
+
+   * [A] Elicitação Avançada: Podemos aprofundar em cada um desses pontos para descobrir nuances ou
+     requisitos ocultos.
+   * [P] Modo Festa: Podemos usar essa base para um brainstorming criativo sobre funcionalidades
+     futuras ou formas diferentes de apresentar os dados.
+   * [C] Continuar: Se estivermos satisfeitos com a clareza que alcançamos, podemos prosseguir para a
+     próxima etapa: detalhar os Requisitos Funcionais.
+
+  Selecione uma Opção: [A] Elicitação Avançada | [P] Modo Festa | [C] Continuar
+
+ 1 GEMINI.md file
+╭────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ >   Type your message or @path/to/file                                                             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ ~\Documents...ojetos_bmad         no sandbox (see /docs)         Auto (Gemini 2.5) /model | 257.2 MB
+
